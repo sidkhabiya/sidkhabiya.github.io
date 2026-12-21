@@ -1,0 +1,18 @@
+.sidebar { position: sticky; top: 0; height: 100vh; box-sizing: border-box; padding: 4rem 0 2.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+.sidebar-content { max-width: 430px; }
+.wordmark { display: inline-block; margin-bottom: 4.4rem; color: var(--ink); font-size: 1.65rem; font-weight: 750; letter-spacing: -.1em; }
+.wordmark span { color: var(--accent); }
+.sidebar h1 { color: #302820; font-size: clamp(3rem, 5vw, 4.4rem); line-height: .98; letter-spacing: -.065em; font-weight: 650; }
+.intro { max-width: 390px; margin: 1.25rem 0 2.6rem; color: #665e54; font-size: 1.07rem; line-height: 1.65; }
+
+@media (max-width: 900px) {
+  .sidebar { padding-top: 3rem; }
+  .wordmark { margin-bottom: 3rem; }
+  .sidebar h1 { font-size: 3.3rem; }
+}
+@media (max-width: 680px) {
+  .sidebar { position: relative; height: auto; min-height: 0; padding: 2.25rem 0 1rem; }
+  .wordmark { margin-bottom: 2.5rem; }
+  .sidebar h1 { font-size: clamp(3.2rem, 15vw, 4.5rem); }
+  .intro { margin-bottom: 1.5rem; }
+}
