@@ -1,0 +1,30 @@
+#root { min-height: 100vh; }
+
+.portfolio {
+  --ink: #322d28;
+  --muted: #71685f;
+  --accent: #a74738;
+  --line: rgba(84, 66, 48, .16);
+  max-width: 1440px;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(330px, .88fr) minmax(0, 1.12fr);
+  column-gap: clamp(3rem, 8vw, 8rem);
+  padding: 0 clamp(2rem, 8vw, 8rem);
+}
+
+.content { max-width: 690px; padding: 5rem 0 2.5rem; }
+.section { scroll-margin-top: 3rem; margin-bottom: 6.75rem; }
+.section h2 { margin: 0 0 1.65rem; color: #302820; font-size: clamp(2.15rem, 4vw, 3.1rem); line-height: 1.13; letter-spacing: -.05em; font-weight: 620; }
+.section-title { font-size: 2.4rem !important; margin-bottom: 1.7rem !important; }
+.card-copy { margin: 0; color: #665d53; font-size: .86rem; line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .portfolio { grid-template-columns: minmax(250px, .75fr) minmax(0, 1fr); column-gap: 3rem; padding: 0 2.5rem; }
+}
+@media (max-width: 680px) {
+  .portfolio { display: block; padding: 0 1.35rem; }
+  .content { padding-top: 2.7rem; }
+  .section { margin-bottom: 4.5rem; }
+}
