@@ -25,7 +25,7 @@ export const experiences: Experience[] = [
     date: 'JUL 2023 — PRESENT',
     title: 'Fullstack Software Engineer',
     company: 'Goldman Sachs',
-    description: 'Building and supporting full stack software for financial products, working across user interfaces, services, and cloud infrastructure.',
+    description: 'Working on an internal documentation site and AI search tools which serve 20,000+ developers.',
     skills: ['TypeScript', 'Java', 'Python', 'AWS', 'React', "C++"],
   },
   {
@@ -39,15 +39,15 @@ export const experiences: Experience[] = [
     date: 'JUN — AUG 2022',
     title: 'Software Engineer Intern',
     company: 'Goldman Sachs',
-    description: 'Contributed to application development and delivery workflows as part of an engineering team.',
-    skills: ['TypeScript', 'REST APIs', 'Docker', 'CI/CD'],
+    description: 'Created a Node.js API to connect services and deployed it with AWS and Docker.',
+    skills: ['TypeScript', 'REST APIs', 'AWS', 'Docker'],
   },
   {
     date: 'JUN — SEP 2021',
     title: 'Software Engineer Intern',
     company: 'Yahoo!',
-    description: 'Worked on software and data tooling with a focus on Python and Java.',
-    skills: ['Python', 'Java', 'Pandas', 'NumPy'],
+    description: 'Built and trained a machine learning model for anomaly detection, and integrated it into Yahoo\'s Android SDK.',
+    skills: ['Python', 'Pandas', 'scikit-learn', 'NumPy', 'Java'],
   },
   {
     date: 'SEP 2015 — JUN 2019',
